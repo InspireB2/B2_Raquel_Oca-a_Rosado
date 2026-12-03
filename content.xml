@@ -1,0 +1,1490 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>base</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>20261126200222910H02</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>20261126200222XBNAP0</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>4.0.6</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>El Clasicismo en la Literatura del piano</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_subtitle</key>
+    <value>Haydn, Mozart y Beethoven</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_author</key>
+    <value>Raquel Ocaña Rosado</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_description</key>
+    <value>Recurso Educativo Abierto para conocer el repertorio pianístico del Clasicismo a través de Haydn, Mozart y Beethoven. Se desarrollarán actividades de investigación, audición y análisis musical, culminando con la elaboración de una presentación interactiva colaborativa en Genially.</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>base</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.6</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1796317848645</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_passScore</key>
+    <value>5</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_passScoreEveryActivity</key>
+    <value>false</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>page-mwxx64wm-5s649lkig</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Proyecto Final B2</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Proyecto Final B2</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Proyecto Final B2</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mwxx64wm-5s649lkig</odePageId>
+      <odeBlockId>block-mwxx64wm-r9nkn27q1</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mwxx64wm-5s649lkig</odePageId>
+          <odeBlockId>block-mwxx64wm-r9nkn27q1</odeBlockId>
+          <odeIdeviceId>idevice-mwxx64wm-p0e0cgpv8</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><img src="{{context_path}}/content/resources/Portada Proyecto Final B2.jpg" title="El Clasicismo en la Literatura del piano" width="800" height="640" alt="Recurso Educativo Abierto para conocer el repertorio pianístico del Clasicismo a través de Haydn, Mozart y Beethoven. Se desarrollarán actividades de investigación, audición y análisis musical, culminando con la elaboración de una presentación interactiva colaborativa en Genially." /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-mwxx64wm-p0e0cgpv8","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><img src=\"{{context_path}}/content/resources/Portada Proyecto Final B2.jpg\" title=\"El Clasicismo en la Literatura del piano\" width=\"800\" height=\"640\" alt=\"Recurso Educativo Abierto para conocer el repertorio pianístico del Clasicismo a través de Haydn, Mozart y Beethoven. Se desarrollarán actividades de investigación, audición y análisis musical, culminando con la elaboración de una presentación interactiva colaborativa en Genially.\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mwxx64wm-y19lhms36</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Introducción</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Introducción</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Introducción</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mwxx64wm-y19lhms36</odePageId>
+      <odeBlockId>block-mwxx64wn-kw445upke</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mwxx64wm-y19lhms36</odePageId>
+          <odeBlockId>block-mwxx64wn-kw445upke</odeBlockId>
+          <odeIdeviceId>idevice-mwxx64wn-szlhcv0xo</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><img src="{{context_path}}/content/resources/1.jpg" title="Portada Descripción proyecto final" width="800" height="640" alt="Portada Descripción proyecto final" /><img src="{{context_path}}/content/resources/2.jpg" title="Descripción proyecto" width="800" height="640" alt="Índice" /></p>
+<p><img src="{{context_path}}/content/resources/3.jpg" title="Descripción proyecto" width="800" height="640" alt="Descripción proyecto" /></p>
+<p><img src="{{context_path}}/content/resources/4.jpg" title="Descripción proyecto" width="800" height="640" alt="Descripción proyecto" /><br /><br />    </p>
+<p><br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-mwxx64wn-szlhcv0xo","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><img src=\"{{context_path}}/content/resources/1.jpg\" title=\"Portada Descripción proyecto final\" width=\"800\" height=\"640\" alt=\"Portada Descripción proyecto final\" /><img src=\"{{context_path}}/content/resources/2.jpg\" title=\"Descripción proyecto\" width=\"800\" height=\"640\" alt=\"Índice\" /></p>\n<p><img src=\"{{context_path}}/content/resources/3.jpg\" title=\"Descripción proyecto\" width=\"800\" height=\"640\" alt=\"Descripción proyecto\" /></p>\n<p><img src=\"{{context_path}}/content/resources/4.jpg\" title=\"Descripción proyecto\" width=\"800\" height=\"640\" alt=\"Descripción proyecto\" /><br /><br />    </p>\n<p><br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mwxx64wm-os1khete6</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Guía didáctica</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Guía didáctica</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Guía didáctica</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mwxx64wm-os1khete6</odePageId>
+      <odeBlockId>block-mwxx64wo-v26hpue4u</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mwxx64wm-os1khete6</odePageId>
+          <odeBlockId>block-mwxx64wo-v26hpue4u</odeBlockId>
+          <odeIdeviceId>idevice-mwxx64wo-ki0o0d0b4</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><br /></p>
+<p><img src="{{context_path}}/content/resources/Portada Guía Didáctica.jpg" title="Guía didáctica" width="800" height="1130" alt="Guía didáctica" /><iframe width="1280" height="640" src="https://docs.google.com/document/d/1NzWGT2iqqtHFrRdtw9nMEQtNw94mLamqxj2JnybzhAc/edit?usp=sharing"></iframe></p>
+<p><br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-mwxx64wo-ki0o0d0b4","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><br /></p>\n<p><img src=\"{{context_path}}/content/resources/Portada Guía Didáctica.jpg\" title=\"Guía didáctica\" width=\"800\" height=\"1130\" alt=\"Guía didáctica\" /><iframe width=\"1280\" height=\"640\" src=\"https://docs.google.com/document/d/1NzWGT2iqqtHFrRdtw9nMEQtNw94mLamqxj2JnybzhAc/edit?usp=sharing\"></iframe></p>\n<p><br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mwxx64wm-pcrgbpd4k</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Curación de contenidos</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Curación de contenidos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Curación de contenidos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mwxx64wm-pcrgbpd4k</odePageId>
+      <odeBlockId>block-mwxx64wo-x090zbzkx</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mwxx64wm-pcrgbpd4k</odePageId>
+          <odeBlockId>block-mwxx64wo-x090zbzkx</odeBlockId>
+          <odeIdeviceId>idevice-mwxx64wo-7vgj9df5v</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><img src="{{context_path}}/content/resources/Portada Curación de contenidos.jpg" title="Curación de contenidos " width="800" height="640" alt="Curación de contenidos" /></p>
+<p><a href="https://www.youtube.com/watch?v=Wmv3HrZFRbo" target="_blank" rel="noopener"></a><br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-mwxx64wo-7vgj9df5v","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><img src=\"{{context_path}}/content/resources/Portada Curación de contenidos.jpg\" title=\"Curación de contenidos \" width=\"800\" height=\"640\" alt=\"Curación de contenidos\" /></p>\n<p><a href=\"https://www.youtube.com/watch?v=Wmv3HrZFRbo\" target=\"_blank\" rel=\"noopener\"></a><br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mwxx64wm-cq6rnambo</odePageId>
+  <odeParentPageId>page-mwxx64wm-pcrgbpd4k</odeParentPageId>
+  <pageName>Curación de contenidos: Alumnado</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Curación de contenidos: Alumnado</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Curación de contenidos: Alumnado</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mwxx64wm-cq6rnambo</odePageId>
+      <odeBlockId>block-mwxx64wo-bxj1kbwwi</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mwxx64wm-cq6rnambo</odePageId>
+          <odeBlockId>block-mwxx64wo-bxj1kbwwi</odeBlockId>
+          <odeIdeviceId>idevice-mwxx64wo-q6o9s85d9</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><a href="https://www.symbaloo.com/shared/AAAAArEFicIAA41_IBiUbg==" title="Symbaloo">Enlace a Symbaloo</a></p>
+<p><img src="{{context_path}}/content/resources/Symbaloo.png" title="Curación de contenidos: Alumnado" width="800" height="640" alt="Curación de contenidos: Alumnado" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-mwxx64wo-q6o9s85d9","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><a href=\"https://www.symbaloo.com/shared/AAAAArEFicIAA41_IBiUbg==\" title=\"Symbaloo\">Enlace a Symbaloo</a></p>\n<p><img src=\"{{context_path}}/content/resources/Symbaloo.png\" title=\"Curación de contenidos: Alumnado\" width=\"800\" height=\"640\" alt=\"Curación de contenidos: Alumnado\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mwxx64wm-7w53pdm36</odePageId>
+  <odeParentPageId>page-mwxx64wm-pcrgbpd4k</odeParentPageId>
+  <pageName>Curación de contenidos: Docentes</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Curación de contenidos: Docentes</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Curación de contenidos: Docentes</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mwxx64wm-7w53pdm36</odePageId>
+      <odeBlockId>block-mwxx64wo-tvjzqylu9</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mwxx64wm-7w53pdm36</odePageId>
+          <odeBlockId>block-mwxx64wo-tvjzqylu9</odeBlockId>
+          <odeIdeviceId>idevice-mwxx64wo-bhf486uud</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><iframe width="1280" height="640" src="https://padlet.com/raquel_ocanarosado/literatura-de-piano-s0257slliirv3hujr4p6"></iframe></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-mwxx64wo-bhf486uud","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><iframe width=\"1280\" height=\"640\" src=\"https://padlet.com/raquel_ocanarosado/literatura-de-piano-s0257slliirv3hujr4p6\"></iframe></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mwxx64wm-d0crnfb4h</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Temporalización/Timeline</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Temporalización/Timeline</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Temporalización/Timeline</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mwxx64wm-d0crnfb4h</odePageId>
+      <odeBlockId>block-mwxx64wo-l5s0hvnm4</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mwxx64wm-d0crnfb4h</odePageId>
+          <odeBlockId>block-mwxx64wo-l5s0hvnm4</odeBlockId>
+          <odeIdeviceId>idevice-mwxx64wo-i1wr7wmvg</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><iframe width="1280" height="640" src="https://www.tiki-toki.com/timeline/entry/2270508/El-clasicismo-en-la-literatura-del-piano/"></iframe></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-mwxx64wo-i1wr7wmvg","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><iframe width=\"1280\" height=\"640\" src=\"https://www.tiki-toki.com/timeline/entry/2270508/El-clasicismo-en-la-literatura-del-piano/\"></iframe></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mwxx64wm-1idqco9xf</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Evaluación: Instrumentos</pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Evaluación: Instrumentos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Evaluación: Instrumentos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mwxx64wm-1idqco9xf</odePageId>
+      <odeBlockId>block-mwxx64wo-zyy1h31bn</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mwxx64wm-1idqco9xf</odePageId>
+          <odeBlockId>block-mwxx64wo-zyy1h31bn</odeBlockId>
+          <odeIdeviceId>idevice-mwxx64wo-crd5w33p1</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><img src="{{context_path}}/content/resources/Instrumentos de evaluación.jpg" title="Instrumentos de evaluación" width="800" height="640" alt="Instrumentos de evaluación" /><br /></p>
+<p><br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-mwxx64wo-crd5w33p1","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><img src=\"{{context_path}}/content/resources/Instrumentos de evaluación.jpg\" title=\"Instrumentos de evaluación\" width=\"800\" height=\"640\" alt=\"Instrumentos de evaluación\" /><br /></p>\n<p><br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mwxx64wm-ymgdbfhmh</odePageId>
+  <odeParentPageId>page-mwxx64wm-1idqco9xf</odeParentPageId>
+  <pageName>Rúbrica analítica</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Rúbrica analítica</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Rúbrica analítica</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Rúbrica analítica</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mwxx64wm-ymgdbfhmh</odePageId>
+      <odeBlockId>block-mwxx64wo-k4z0hb63l</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mwxx64wm-ymgdbfhmh</odePageId>
+          <odeBlockId>block-mwxx64wo-k4z0hb63l</odeBlockId>
+          <odeIdeviceId>idevice-mwxx64wo-ynseo0hgp</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <figure class="exe-figure position-center" style="width: 800px;"><img src="{{context_path}}/content/resources/Rúbrica analítica.png" title="Rúbrica analítica" width="800" height="640" alt="Rúbrica analítica" />
+<figcaption class="figcaption">La rúbrica será utilizada en las sesiones 1, 2 y 3 para valorar la evolución del teclado, el análisis, las audiciones, la comparación de interpretaciones, la exposición y la colaboración. Cada indicador se valorará de 1 a 4 y se registrarán evidencias individuales, incluso en el trabajo en grupo.</figcaption>
+</figure>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-mwxx64wo-ynseo0hgp","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<figure class=\"exe-figure position-center\" style=\"width: 800px;\"><img src=\"{{context_path}}/content/resources/Rúbrica analítica.png\" title=\"Rúbrica analítica\" width=\"800\" height=\"640\" alt=\"Rúbrica analítica\" />\n<figcaption class=\"figcaption\">La rúbrica será utilizada en las sesiones 1, 2 y 3 para valorar la evolución del teclado, el análisis, las audiciones, la comparación de interpretaciones, la exposición y la colaboración. Cada indicador se valorará de 1 a 4 y se registrarán evidencias individuales, incluso en el trabajo en grupo.</figcaption>\n</figure>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mwxx64wm-furnd1tw6</odePageId>
+  <odeParentPageId>page-mwxx64wm-1idqco9xf</odeParentPageId>
+  <pageName>Escala de valoración</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Escala de valoración</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Escala de valoración</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Escala de valoración</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mwxx64wm-furnd1tw6</odePageId>
+      <odeBlockId>block-mwxx64wo-masmqas6a</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mwxx64wm-furnd1tw6</odePageId>
+          <odeBlockId>block-mwxx64wo-masmqas6a</odeBlockId>
+          <odeIdeviceId>idevice-mwxx64wo-ygwu58i1j</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><img src="{{context_path}}/content/resources/Escala de valoración.png" title="Escala de valoración" width="800" height="640" alt="Escala de valoración" /><br /></p>
+<p><br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-mwxx64wo-ygwu58i1j","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><img src=\"{{context_path}}/content/resources/Escala de valoración.png\" title=\"Escala de valoración\" width=\"800\" height=\"640\" alt=\"Escala de valoración\" /><br /></p>\n<p><br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mwxx64wm-nqhccie4q</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Licencias y protección de datos</pageName>
+  <odeNavStructureOrder>6</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Licencias y protección de datos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Licencias y protección de datos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mwxx64wm-nqhccie4q</odePageId>
+      <odeBlockId>block-mwxx64wo-n9k0k6yyx</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mwxx64wm-nqhccie4q</odePageId>
+          <odeBlockId>block-mwxx64wo-n9k0k6yyx</odeBlockId>
+          <odeIdeviceId>idevice-mwxx64wo-lj1fxsqs0</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><img src="{{context_path}}/content/resources/Portada Licencias y protección de datos.jpg" title="Licencias y protección de datos" width="800" height="640" alt="Licencias y protección de datos" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-mwxx64wo-lj1fxsqs0","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><img src=\"{{context_path}}/content/resources/Portada Licencias y protección de datos.jpg\" title=\"Licencias y protección de datos\" width=\"800\" height=\"640\" alt=\"Licencias y protección de datos\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mwxx64wm-iad95jnnb</odePageId>
+  <odeParentPageId>page-mwxx64wm-nqhccie4q</odeParentPageId>
+  <pageName>Infografía: Licencias y Protección de datos</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Infografía: Licencias y Protección de datos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Infografía: Licencias y Protección de datos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mwxx64wm-iad95jnnb</odePageId>
+      <odeBlockId>block-mwxx64wp-v34fwip7p</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mwxx64wm-iad95jnnb</odePageId>
+          <odeBlockId>block-mwxx64wp-v34fwip7p</odeBlockId>
+          <odeIdeviceId>idevice-mwxx64wp-cdq6mtiur</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><img src="{{context_path}}/content/resources/Música y seguridad digital.jpg" title="Infografía Licencias" width="800" height="640" alt="Infografía Licencias " /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-mwxx64wp-cdq6mtiur","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><img src=\"{{context_path}}/content/resources/Música y seguridad digital.jpg\" title=\"Infografía Licencias\" width=\"800\" height=\"640\" alt=\"Infografía Licencias \" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mwxx64wm-6hrj7a5ld</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Varios</pageName>
+  <odeNavStructureOrder>7</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Varios</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Varios</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mwxx64wm-6hrj7a5ld</odePageId>
+      <odeBlockId>block-mwxx64wp-cn7ul0neq</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mwxx64wm-6hrj7a5ld</odePageId>
+          <odeBlockId>block-mwxx64wp-cn7ul0neq</odeBlockId>
+          <odeIdeviceId>idevice-mwxx64wp-0i5gt0722</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <div class="exe-fx exe-accordion">
+<h2>Localizo un ABP, un proyecto, una SdA, REA...</h2>
+<p>¡Hola a todos/as!</p>
+<p>Para esta actividad me interesaba especialmente encontrar un proyecto relacionado con la enseñanza del piano en el conservatorio, ya que es mi especialidad y me gustaría conocer experiencias que puedan servir de inspiración para mi práctica docente.</p>
+<p>Buscando propuestas, he encontrado el Proyecto Piano Joven, una iniciativa pedagógica desarrollada por el profesor Ignacio Torner en el Conservatorio Profesional de Música Cristóbal de Morales de Sevilla.</p>
+<p>El proyecto tiene como objetivo acercar al alumnado al repertorio pianístico contemporáneo español e iberoamericano, ofreciéndole la oportunidad de participar en una experiencia musical que va más allá de la clase individual de instrumento.</p>
+<p>Los estudiantes no solo preparan e interpretan las obras, sino que también se implican en la organización de una gira de conciertos, participando en diferentes aspectos artísticos, técnicos y organizativos.</p>
+<p>Aunque no se presenta formalmente como un ABP, considero que comparte muchas de sus características: el alumnado asume un papel activo, trabaja de forma colaborativa, desarrolla su autonomía y participa en un proyecto con una finalidad real y un producto final concreto, como son los conciertos públicos.</p>
+<p>Me ha parecido una propuesta muy interesante porque demuestra cómo la enseñanza del piano, tradicionalmente centrada en el trabajo individual, puede enriquecerse mediante experiencias colectivas y proyectos que conecten el aprendizaje instrumental con la realidad profesional.</p>
+<p>Aquí os dejo el enlace a la web del proyecto: <a href="https://proyectopianojoven.wordpress.com/" title="">Proyecto piano joven</a></p>
+<p>Saludos,</p>
+<p>Raquel</p>
+<h2>Herramientas para la comunicación</h2>
+<p>Buenas tardes, Gonzalo:</p>
+<p>En primer lugar, me parece muy acertada la iniciativa de mejorar la comunicación entre los distintos sectores de la comunidad educativa, ya que una comunicación fluida, organizada y eficaz es fundamental para el buen funcionamiento de cualquier centro.</p>
+<p>No obstante, considero que sería conveniente revisar algunas de las herramientas propuestas, especialmente el uso de WhatsApp, y apostar por una plataforma institucional que permita centralizar la comunicación y el trabajo colaborativo.</p>
+<p>1. Comunicación entre el profesorado</p>
+<p>Aunque WhatsApp es una aplicación rápida y muy extendida, considero que no es la herramienta más adecuada para establecer comunicaciones oficiales entre docentes.</p>
+<p>En primer lugar, utilizar grupos de WhatsApp implica compartir los números de teléfono personales con otros participantes, lo que puede afectar a la privacidad del profesorado.</p>
+<p>Por otro lado, el uso de WhatsApp puede dificultar la desconexión digital, al mezclar las comunicaciones profesionales con las personales y generar la sensación de tener que estar disponible fuera del horario laboral.</p>
+<p>Como alternativa, propongo Microsoft Teams, que permite crear equipos y canales específicos para el claustro, los departamentos, los equipos docentes o los distintos niveles educativos. Además de comunicarnos mediante mensajes, podríamos organizar reuniones virtuales, compartir documentos, elaborar materiales de forma colaborativa y mantener toda la información organizada en un mismo entorno, sin necesidad de facilitar nuestros teléfonos particulares.</p>
+<p>2. Comunicación entre profesorado y alumnado</p>
+<p>Estoy de acuerdo con la propuesta de evitar los canales privados de comunicación con el alumnado y utilizar exclusivamente herramientas educativas institucionales. Moodle Centros me parece una opción adecuada, pero considero que Microsoft Teams también podría resultar muy útil, ya que integra la comunicación con otras funcionalidades educativas.</p>
+<p>3. Comunicación entre profesorado y familias</p>
+<p>En cuanto a la comunicación con las familias, considero que sería conveniente establecer un sistema común para todo el centro, evitando que cada tutor o tutora utilice herramientas diferentes, ya que esto podría generar confusión y dificultar el acceso a la información.</p>
+<p>Mi propuesta sería continuar utilizando Microsoft Teams también para la comunicación con las familias, de manera que toda la comunidad educativa pudiera beneficiarse de un entorno digital compartido, organizado y seguro.</p>
+<p>Una de las ventajas de Teams es que permite incorporar a las familias mediante cuentas específicas o accesos de invitados, siempre que esta posibilidad esté autorizada y configurada por la Administración educativa. Además, Teams permitiría organizar reuniones virtuales con las familias, compartir documentos, facilitar información sobre actividades del centro y crear espacios de colaboración, siempre respetando la confidencialidad de los datos del alumnado y los permisos de acceso correspondientes.</p>
+<p>Esta herramienta se complementaría con iPasen, que seguiría siendo el canal oficial de comunicación establecido por la Consejería. A través de iPasen se gestionarían las comunicaciones administrativas y académicas oficiales.</p>
+<p>Considero que combinar ambas plataformas permitiría ofrecer una comunicación más cercana, accesible y organizada, sin renunciar a la seguridad, la protección de datos personales y el uso de herramientas institucionales.</p>
+<p>En definitiva, creo que la comunicación educativa no debe depender de aplicaciones personales como WhatsApp, sino de herramientas institucionales que ofrezcan garantías de privacidad, organización y seguridad. Microsoft Teams puede ser una excelente opción para avanzar hacia un modelo de centro más coordinado, colaborativo y digitalmente responsable.</p>
+<p>Un saludo,</p>
+<p>Raquel</p>
+<h2>Herramientas para la creación y publicación de contenido</h2>
+<p>Para mi proyecto de Literatura del Piano, dirigido al alumnado de 5.º de Enseñanzas Profesionales de Música, me gustaría proponer el uso de Genially como herramienta digital colaborativa para elaborar el producto final.</p>
+<p>La actividad consistirá en que el alumnado realice una presentación interactiva que recoja, a modo de resumen, los contenidos trabajados en clase sobre el Clasicismo, centrándose en las principales características de Haydn, Mozart y Beethoven, así como en sus semejanzas y diferencias.</p>
+<p>He elegido Genially porque permite presentar la información de una manera visual, dinámica y creativa, incorporando imágenes, partituras, enlaces y recursos audiovisuales. Además, el trabajo colaborativo favorecerá que el alumnado participe activamente en la selección, organización y síntesis de los contenidos, en lugar de limitarse a memorizar la información.</p>
+<p>En mi caso, uno de los principales inconvenientes es la disponibilidad limitada de recursos tecnológicos en el aula. Actualmente, ya tengo preparados los contenidos en PowerPoint, lo que me permite desarrollar las clases sin necesidad de conexión a Internet. Sin embargo, considero interesante dar un paso más y utilizar Genially para que sea el propio alumnado quien elabore un resumen interactivo de lo aprendido.</p>
+<p>Teniendo en cuenta la edad y las características del alumnado, considero que es una herramienta adecuada para desarrollar su autonomía, creatividad y competencia digital. Además, el trabajo podrá organizarse previamente en clase mediante esquemas o materiales impresos, dejando la elaboración digital para los momentos en los que se disponga de los recursos necesarios.</p>
+<p>De esta forma, pretendo integrar progresivamente las nuevas tecnologías en mi práctica docente, adaptándome a las posibilidades reales del centro y favoreciendo un aprendizaje más participativo y significativo.</p>
+<p></p>
+</div>
+<p><br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-mwxx64wp-0i5gt0722","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<div class=\"exe-fx exe-accordion\">\n<h2>Localizo un ABP, un proyecto, una SdA, REA...</h2>\n<p>¡Hola a todos/as!</p>\n<p>Para esta actividad me interesaba especialmente encontrar un proyecto relacionado con la enseñanza del piano en el conservatorio, ya que es mi especialidad y me gustaría conocer experiencias que puedan servir de inspiración para mi práctica docente.</p>\n<p>Buscando propuestas, he encontrado el Proyecto Piano Joven, una iniciativa pedagógica desarrollada por el profesor Ignacio Torner en el Conservatorio Profesional de Música Cristóbal de Morales de Sevilla.</p>\n<p>El proyecto tiene como objetivo acercar al alumnado al repertorio pianístico contemporáneo español e iberoamericano, ofreciéndole la oportunidad de participar en una experiencia musical que va más allá de la clase individual de instrumento.</p>\n<p>Los estudiantes no solo preparan e interpretan las obras, sino que también se implican en la organización de una gira de conciertos, participando en diferentes aspectos artísticos, técnicos y organizativos.</p>\n<p>Aunque no se presenta formalmente como un ABP, considero que comparte muchas de sus características: el alumnado asume un papel activo, trabaja de forma colaborativa, desarrolla su autonomía y participa en un proyecto con una finalidad real y un producto final concreto, como son los conciertos públicos.</p>\n<p>Me ha parecido una propuesta muy interesante porque demuestra cómo la enseñanza del piano, tradicionalmente centrada en el trabajo individual, puede enriquecerse mediante experiencias colectivas y proyectos que conecten el aprendizaje instrumental con la realidad profesional.</p>\n<p>Aquí os dejo el enlace a la web del proyecto: <a href=\"https://proyectopianojoven.wordpress.com/\" title=\"\">Proyecto piano joven</a></p>\n<p>Saludos,</p>\n<p>Raquel</p>\n<h2>Herramientas para la comunicación</h2>\n<p>Buenas tardes, Gonzalo:</p>\n<p>En primer lugar, me parece muy acertada la iniciativa de mejorar la comunicación entre los distintos sectores de la comunidad educativa, ya que una comunicación fluida, organizada y eficaz es fundamental para el buen funcionamiento de cualquier centro.</p>\n<p>No obstante, considero que sería conveniente revisar algunas de las herramientas propuestas, especialmente el uso de WhatsApp, y apostar por una plataforma institucional que permita centralizar la comunicación y el trabajo colaborativo.</p>\n<p>1. Comunicación entre el profesorado</p>\n<p>Aunque WhatsApp es una aplicación rápida y muy extendida, considero que no es la herramienta más adecuada para establecer comunicaciones oficiales entre docentes.</p>\n<p>En primer lugar, utilizar grupos de WhatsApp implica compartir los números de teléfono personales con otros participantes, lo que puede afectar a la privacidad del profesorado.</p>\n<p>Por otro lado, el uso de WhatsApp puede dificultar la desconexión digital, al mezclar las comunicaciones profesionales con las personales y generar la sensación de tener que estar disponible fuera del horario laboral.</p>\n<p>Como alternativa, propongo Microsoft Teams, que permite crear equipos y canales específicos para el claustro, los departamentos, los equipos docentes o los distintos niveles educativos. Además de comunicarnos mediante mensajes, podríamos organizar reuniones virtuales, compartir documentos, elaborar materiales de forma colaborativa y mantener toda la información organizada en un mismo entorno, sin necesidad de facilitar nuestros teléfonos particulares.</p>\n<p>2. Comunicación entre profesorado y alumnado</p>\n<p>Estoy de acuerdo con la propuesta de evitar los canales privados de comunicación con el alumnado y utilizar exclusivamente herramientas educativas institucionales. Moodle Centros me parece una opción adecuada, pero considero que Microsoft Teams también podría resultar muy útil, ya que integra la comunicación con otras funcionalidades educativas.</p>\n<p>3. Comunicación entre profesorado y familias</p>\n<p>En cuanto a la comunicación con las familias, considero que sería conveniente establecer un sistema común para todo el centro, evitando que cada tutor o tutora utilice herramientas diferentes, ya que esto podría generar confusión y dificultar el acceso a la información.</p>\n<p>Mi propuesta sería continuar utilizando Microsoft Teams también para la comunicación con las familias, de manera que toda la comunidad educativa pudiera beneficiarse de un entorno digital compartido, organizado y seguro.</p>\n<p>Una de las ventajas de Teams es que permite incorporar a las familias mediante cuentas específicas o accesos de invitados, siempre que esta posibilidad esté autorizada y configurada por la Administración educativa. Además, Teams permitiría organizar reuniones virtuales con las familias, compartir documentos, facilitar información sobre actividades del centro y crear espacios de colaboración, siempre respetando la confidencialidad de los datos del alumnado y los permisos de acceso correspondientes.</p>\n<p>Esta herramienta se complementaría con iPasen, que seguiría siendo el canal oficial de comunicación establecido por la Consejería. A través de iPasen se gestionarían las comunicaciones administrativas y académicas oficiales.</p>\n<p>Considero que combinar ambas plataformas permitiría ofrecer una comunicación más cercana, accesible y organizada, sin renunciar a la seguridad, la protección de datos personales y el uso de herramientas institucionales.</p>\n<p>En definitiva, creo que la comunicación educativa no debe depender de aplicaciones personales como WhatsApp, sino de herramientas institucionales que ofrezcan garantías de privacidad, organización y seguridad. Microsoft Teams puede ser una excelente opción para avanzar hacia un modelo de centro más coordinado, colaborativo y digitalmente responsable.</p>\n<p>Un saludo,</p>\n<p>Raquel</p>\n<h2>Herramientas para la creación y publicación de contenido</h2>\n<p>Para mi proyecto de Literatura del Piano, dirigido al alumnado de 5.º de Enseñanzas Profesionales de Música, me gustaría proponer el uso de Genially como herramienta digital colaborativa para elaborar el producto final.</p>\n<p>La actividad consistirá en que el alumnado realice una presentación interactiva que recoja, a modo de resumen, los contenidos trabajados en clase sobre el Clasicismo, centrándose en las principales características de Haydn, Mozart y Beethoven, así como en sus semejanzas y diferencias.</p>\n<p>He elegido Genially porque permite presentar la información de una manera visual, dinámica y creativa, incorporando imágenes, partituras, enlaces y recursos audiovisuales. Además, el trabajo colaborativo favorecerá que el alumnado participe activamente en la selección, organización y síntesis de los contenidos, en lugar de limitarse a memorizar la información.</p>\n<p>En mi caso, uno de los principales inconvenientes es la disponibilidad limitada de recursos tecnológicos en el aula. Actualmente, ya tengo preparados los contenidos en PowerPoint, lo que me permite desarrollar las clases sin necesidad de conexión a Internet. Sin embargo, considero interesante dar un paso más y utilizar Genially para que sea el propio alumnado quien elabore un resumen interactivo de lo aprendido.</p>\n<p>Teniendo en cuenta la edad y las características del alumnado, considero que es una herramienta adecuada para desarrollar su autonomía, creatividad y competencia digital. Además, el trabajo podrá organizarse previamente en clase mediante esquemas o materiales impresos, dejando la elaboración digital para los momentos en los que se disponga de los recursos necesarios.</p>\n<p>De esta forma, pretendo integrar progresivamente las nuevas tecnologías en mi práctica docente, adaptándome a las posibilidades reales del centro y favoreciendo un aprendizaje más participativo y significativo.</p>\n<p></p>\n</div>\n<p><br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>2</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mwxx64wm-nymatr25l</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Créditos</pageName>
+  <odeNavStructureOrder>8</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Créditos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Créditos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mwxx64wm-nymatr25l</odePageId>
+      <odeBlockId>block-mwy28okm-tyxrubdft</odeBlockId>
+      <blockName>Descargar el archivo fuente</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mwxx64wm-nymatr25l</odePageId>
+          <odeBlockId>block-mwy28okm-tyxrubdft</odeBlockId>
+          <odeIdeviceId>idevice-1795728259172-mx69c1u01</odeIdeviceId>
+          <odeIdeviceTypeName>download-source-file</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-download-package-instructions"><table class="exe-table exe-package-info"><caption>Información general sobre este recurso educativo</caption>
+<tbody>
+<tr>
+<th>Título</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-title">El Clasicismo en la Literatura del piano</span></td>
+</tr>
+<tr>
+<th>Descripción</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-description">Recurso Educativo Abierto para conocer el repertorio pianístico del Clasicismo a través de Haydn, Mozart y Beethoven. Se desarrollarán actividades de investigación, audición y análisis musical, culminando con la elaboración de una presentación interactiva colaborativa en Genially.</span></td>
+</tr>
+<tr>
+<th>Autoría</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-author">Raquel Ocaña Rosado</span></td>
+</tr>
+<tr>
+<th>Licencia</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-license">creative commons: attribution - share alike 4.0</span></td>
+</tr>
+</tbody>
+</table>
+<p style="text-align: center;">Este contenido fue creado con <a href="https://exelearning.net/">eXeLearning</a>, el editor libre y de fuente abierta diseñado para crear recursos educativos.</p></div><p class="exe-download-package-link"><a download="exe-package:elp-name" href="exe-package:elp" style="background-color:#107275;color:#ffffff;">Descargar el archivo .elpx</a></p>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
